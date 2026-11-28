@@ -12,13 +12,17 @@ body {
     padding-top: 60px;
     background-color: #f4f4f4;
     max-width: 100vw;
-    overflow-x: hidden; /* Blocca qualsiasi fuoriuscita orizzontale */
+    overflow-x: hidden;
+    /* Blocca qualsiasi fuoriuscita orizzontale */
 }
 
 /* Assicura che i calcoli di larghezza includano il padding */
-*, *:before, *:after {
+*,
+*:before,
+*:after {
     box-sizing: border-box;
 }
+
 /* RIMOSSO: body.content-loaded { opacity: 1; } - Ora gestito da #app-wrapper */
 
 .main-header {
@@ -41,7 +45,8 @@ body {
 .left-header-group {
     display: flex;
     align-items: center;
-    gap: 15px; /* Spazio tra il menu hamburger e l'icona mappa */
+    gap: 15px;
+    /* Spazio tra il menu hamburger e l'icona mappa */
 }
 
 /* Correzione posizione e colore icona mappa nell'header */
@@ -49,7 +54,8 @@ body {
     display: flex;
     align-items: center;
     text-decoration: none;
-    color: #28a745 !important; /* Forza il colore verde */
+    color: #28a745 !important;
+    /* Forza il colore verde */
     font-weight: bold;
     font-size: 14px;
 }
@@ -57,8 +63,10 @@ body {
 .pin-icon {
     width: 24px;
     height: 24px;
-    margin-right: 5px; /* Spazio tra icona e parola "Mappa" */
-    fill: #28a745 !important; /* Forza il colore del SVG */
+    margin-right: 5px;
+    /* Spazio tra icona e parola "Mappa" */
+    fill: #28a745 !important;
+    /* Forza il colore del SVG */
 }
 
 /* Assicura che il gruppo di sinistra non collassi */
@@ -66,7 +74,7 @@ body {
     display: flex;
     align-items: center;
     gap: 15px;
-    min-width: 100px; 
+    min-width: 100px;
 }
 
 .content-body {
@@ -75,13 +83,16 @@ body {
     margin: 0 auto;
     text-align: justify;
 }
+
 /* style.css - Aggiunta Cruciale per bloccare lo scroll */
 
 /* -------------------- GESTIONE BLOCCO SCROLL -------------------- */
 /* Questa classe impedisce lo scroll del contenuto principale quando il menu è aperto */
 body.menu-open {
-    overflow: hidden; /* Impedisce lo scorrimento verticale e orizzontale */
+    overflow: hidden;
+    /* Impedisce lo scorrimento verticale e orizzontale */
 }
+
 /* -------------------- MENU PRINCIPALE (A Sinistra) -------------------- */
 
 .menu-toggle {
@@ -174,8 +185,10 @@ body.menu-open {
 
 /* Stili specifici per i link (testo bianco senza sottolineatura) */
 #navBarMain .nav-bar-content ul li a {
-    color: white; 			/* Testo in bianco */
-    text-decoration: none; 	/* Rimuove la sottolineatura */
+    color: white;
+    /* Testo in bianco */
+    text-decoration: none;
+    /* Rimuove la sottolineatura */
     font-size: 1.2em;
     display: block;
     padding: 10px 0;
@@ -184,7 +197,8 @@ body.menu-open {
 
 /* Stile per l'hover (quando il mouse passa sopra) */
 #navBarMain .nav-bar-content ul li a:hover {
-    color: #cccccc; /* Un grigio chiaro per l'effetto hover */
+    color: #cccccc;
+    /* Un grigio chiaro per l'effetto hover */
 }
 
 /* -------------------- ELEMENTI DI DESTRA (Bandiere e POI) -------------------- */
@@ -192,7 +206,8 @@ body.menu-open {
 .right-header-group {
     display: flex;
     align-items: center;
-    max-width: 60%; /* Mantiene il gruppo a destra contenuto */
+    max-width: 60%;
+    /* Mantiene il gruppo a destra contenuto */
     justify-content: flex-end;
 }
 
@@ -248,8 +263,10 @@ body.menu-open {
 
 /* Trova la regola esistente per .poi-links li a */
 .poi-links li a,
-.poi-links li a:visited { /* <-- ASSOLUTAMENTE CRITICO: AGGIUNGI :visited */
-    color: #f4f4f4; /* Colore chiaro per NON visitati E visitati */
+.poi-links li a:visited {
+    /* <-- ASSOLUTAMENTE CRITICO: AGGIUNGI :visited */
+    color: #f4f4f4;
+    /* Colore chiaro per NON visitati E visitati */
     text-decoration: none;
     display: block;
     padding: 10px 0;
@@ -259,17 +276,21 @@ body.menu-open {
 /* Applichiamo lo stesso colore chiaro anche allo stato hover/focus */
 .poi-links li a:hover,
 .poi-links li a:focus {
-    color: #00ff00; /* Il tuo colore hover originale (verde brillante) */
-    background-color: #444; /* Leggero sfondo per evidenziare */
+    color: #00ff00;
+    /* Il tuo colore hover originale (verde brillante) */
+    background-color: #444;
+    /* Leggero sfondo per evidenziare */
 }
 
 /* -------------------- SELETTORE LINGUA -------------------- */
 
 .language-selector {
     display: flex;
-    gap: 3px; /* Ridotto leggermente il gap per schermi piccoli */
+    gap: 3px;
+    /* Ridotto leggermente il gap per schermi piccoli */
     margin-right: 5px;
-    flex-shrink: 1; /* Permette alle bandiere di adattarsi */
+    flex-shrink: 1;
+    /* Permette alle bandiere di adattarsi */
 }
 
 .language-selector button {
@@ -286,7 +307,8 @@ body.menu-open {
 }
 
 .language-selector img {
-    width: 22px; /* Ridotto di 2px per farle stare comode su tutti i telefoni */
+    width: 22px;
+    /* Ridotto di 2px per farle stare comode su tutti i telefoni */
     height: 15px;
     vertical-align: middle;
     border: 1px solid #ccc;
@@ -302,7 +324,8 @@ body.menu-open {
 .header-image-container {
     position: relative;
     width: 100%;
-    max-width: 100%; /* FIX MOBILE: Impedisce l'allargamento del contenitore */
+    max-width: 100%;
+    /* FIX MOBILE: Impedisce l'allargamento del contenitore */
 
     /* 🔥 FIX: Usa aspect-ratio per mantenere la proporzione 16:9 su tutti i dispositivi. */
     aspect-ratio: 16 / 9;
@@ -319,7 +342,8 @@ body.menu-open {
     /* L'immagine deve occupare il 100% dell'area definita dall'aspect-ratio */
     width: 100%;
     height: 100%;
-    max-width: 100%; /* FIX MOBILE: Impedisce l'allargamento del contenitore */
+    max-width: 100%;
+    /* FIX MOBILE: Impedisce l'allargamento del contenitore */
     object-fit: cover;
     display: block;
 }
@@ -336,7 +360,8 @@ body.menu-open {
     margin: 0;
     font-size: 1.5em;
     box-sizing: border-box;
-    text-align: center; /* 🔥 Mantieni solo la regola che vuoi applicare */
+    text-align: center;
+    /* 🔥 Mantieni solo la regola che vuoi applicare */
 }
 
 
@@ -392,14 +417,17 @@ body.menu-open {
 /* 1. Stile dell'overlay di caricamento (visibile di default) */
 /* Questo copre lo schermo con un background bianco e centra il messaggio */
 #loading-message {
-    position: fixed; /* Essenziale per coprire l'intera finestra */
+    position: fixed;
+    /* Essenziale per coprire l'intera finestra */
     top: 0;
     left: 0;
     width: 100%;
     height: 100%;
     background-color: #ffffff;
-    z-index: 10000; /* Assicurati che sia sopra ogni altro elemento */
-    display: flex; /* Centra il testo "Caricamento in corso..." */
+    z-index: 10000;
+    /* Assicurati che sia sopra ogni altro elemento */
+    display: flex;
+    /* Centra il testo "Caricamento in corso..." */
     align-items: center;
     justify-content: center;
 }
@@ -408,7 +436,7 @@ body.menu-open {
 /* body.content-loaded è la condizione che fa sparire l'overlay di caricamento */
 body.content-loaded #loading-message {
     /* Uso 'display: none' per assicurare che sparisca e non blocchi interazioni */
-    display: none; 
+    display: none;
 }
 
 
@@ -426,7 +454,8 @@ body.content-loaded #loading-message {
 /* 4. Mostra il contenuto principale (fade-in) quando il JS è pronto */
 /* body.content-loaded è la condizione per mostrare l'app */
 body.content-loaded #app-wrapper {
-    opacity: 1; /* Il contenuto svanisce (fade-in) */
+    opacity: 1;
+    /* Il contenuto svanisce (fade-in) */
 }
 
 /* =========================================== */
@@ -438,42 +467,56 @@ body.content-loaded #app-wrapper {
 /* =========================================== */
 
 @media (min-width: 992px) {
-    
+
     /* Aumenta la dimensione base del testo in tutto il corpo */
     body {
-        font-size: 1.1em; /* Aumenta leggermente il testo base (da 16px a circa 17.6px) */
+        font-size: 1.1em;
+        /* Aumenta leggermente il testo base (da 16px a circa 17.6px) */
     }
 
     /* Aumenta la dimensione del contenuto principale */
     .content-body {
-        padding: 40px; /* Più spazio interno sui desktop */
-        font-size: 1.05em; /* Un ulteriore leggero aumento per il testo del corpo */
+        padding: 40px;
+        /* Più spazio interno sui desktop */
+        font-size: 1.05em;
+        /* Un ulteriore leggero aumento per il testo del corpo */
     }
 
     /* Aumenta il titolo della pagina nell'header */
     .header-title {
-        font-size: 2em; /* Titolo più grande e impattante (era 1.5em) */
+        font-size: 2em;
+        /* Titolo più grande e impattante (era 1.5em) */
         padding: 15px 25px;
     }
 
-    /* Aumenta la dimensione dei link nel Menu Principale */
+    /* Riduce la dimensione dei link delle pagine nel Menu Principale su desktop, lasciando intatte le categorie verdi */
     #navBarMain .nav-bar-content ul li a {
-        font-size: 1.4em; /* Leggermente più grande (era 1.2em) */
+        font-size: 0.95rem;
+        padding: 8px 14px;
+    }
+
+    #navBarMain .nav-bar-content ul.submenu-poi li a {
+        font-size: 0.88rem;
+        padding: 7px 14px 7px 22px;
     }
 
     /* Aumenta il testo dei POI vicini */
     .poi-links li a {
-        font-size: 1.1em; /* Leggermente più leggibile (era 1.0em) */
+        font-size: 1.1em;
+        /* Leggermente più leggibile (era 1.0em) */
     }
 
     /* Aumenta il testo del footer (piccolo testo informativo) */
     .info-footer {
-        font-size: 0.9em; /* Mantienilo piccolo, ma aumentalo leggermente per leggibilità */
+        font-size: 0.9em;
+        /* Mantienilo piccolo, ma aumentalo leggermente per leggibilità */
     }
 
     #map {
-        height: 600px; /* Altezza fissa generosa per desktop */
-        border-radius: 8px; /* Arrotondata come piace a te */
+        height: 600px;
+        /* Altezza fissa generosa per desktop */
+        border-radius: 8px;
+        /* Arrotondata come piace a te */
         margin-top: 10px;
         width: 100%;
     }
@@ -492,24 +535,30 @@ body.content-loaded #app-wrapper {
 /* BASE: Mobile (Sotto i 992px) */
 #map {
     width: 100%;
-    height: 70vh; /* Più alta su mobile per facilitare il tocco */
-    border-radius: 0; /* Estesa ai bordi */
+    height: 70vh;
+    /* Più alta su mobile per facilitare il tocco */
+    border-radius: 0;
+    /* Estesa ai bordi */
     margin: 0;
     z-index: 1;
 }
 
 /* Forza il colore dell'icona mappa se appare nera */
 .map-link {
-    color: #28a745 !important; /* Verde come lo volevi */
+    color: #28a745 !important;
+    /* Verde come lo volevi */
     text-decoration: none;
     display: flex;
     align-items: center;
 }
+
 .pin-icon {
     width: 24px;
     height: 24px;
-    fill: currentColor; /* Prende il verde dal map-link */
+    fill: currentColor;
+    /* Prende il verde dal map-link */
 }
+
 /* Pin di Gruppo (Cluster Verde) */
 .cluster-pin {
     background-color: #28a745 !important;
@@ -522,16 +571,16 @@ body.content-loaded #app-wrapper {
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
-    box-shadow: 0 3px 6px rgba(0,0,0,0.4) !important;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.4) !important;
     cursor: pointer !important;
     z-index: 1000 !important;
 }
 
 /* Nuovi ID con suffisso -map per non disturbare le altre pagine */
 #close-cluster-btn-map {
-    display: none; 
+    display: none;
     position: fixed;
-    top: 75px; 
+    top: 75px;
     right: 15px;
     z-index: 2100;
     background-color: #28a745;
@@ -541,24 +590,25 @@ body.content-loaded #app-wrapper {
     border-radius: 4px;
     font-weight: bold;
     cursor: pointer;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
     max-width: calc(100vw - 30px);
 }
 
 #nearbyMenuPlaceholder-map {
-    display: none; 
+    display: none;
     position: fixed;
-    top: 125px; 
-    right: 15px; 
+    top: 125px;
+    right: 15px;
     width: 280px;
     max-width: calc(100vw - 30px);
-    background: #000000 !important; /* Fondo Nero richiesto */
+    background: #000000 !important;
+    /* Fondo Nero richiesto */
     padding: 12px;
     border-radius: 8px;
     z-index: 2050;
     flex-direction: column;
     gap: 8px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
     box-sizing: border-box;
 }
 
@@ -580,35 +630,40 @@ body.content-loaded #app-wrapper {
     white-space: normal;
     word-wrap: break-word;
 }
+
 #menu-vicini li a {
     display: flex;
     align-items: center;
-    gap: 10px; /* Crea lo spazio corretto tra icona e testo */
+    gap: 10px;
+    /* Crea lo spazio corretto tra icona e testo */
     text-decoration: none;
 }
 
 /* Impedisce alle icone del menu di sparire o rimpicciolirsi */
-#menu-vicini li a img, 
-.left-header-group svg, 
+#menu-vicini li a img,
+.left-header-group svg,
 .map-link img {
     width: 24px !important;
     height: 24px !important;
-    flex-shrink: 0 !important; /* Questo è il comando chiave */
+    flex-shrink: 0 !important;
+    /* Questo è il comando chiave */
     display: inline-block;
 }
 
-#menu-vicini li a, 
+#menu-vicini li a,
 .cluster-menu-item-map {
     display: flex !important;
     align-items: center !important;
-    gap: 12px !important; /* Spazio tra icona e testo [cite: 13] */
+    gap: 12px !important;
+    /* Spazio tra icona e testo [cite: 13] */
     text-align: left;
 }
 
 /* Protezione per le icone/emoji */
 #menu-vicini li a span:first-child,
 .cluster-menu-item-map span:first-child {
-    flex-shrink: 0 !important; /* IMPEDISCE all'icona di sparire */
+    flex-shrink: 0 !important;
+    /* IMPEDISCE all'icona di sparire */
     min-width: 25px;
     display: inline-block;
 }
@@ -618,32 +673,40 @@ body.content-loaded #app-wrapper {
 /* 1. Il contenitore della pagina intercetta la tabella più larga e abilita lo scroll */
 .content-body {
     overflow-x: auto !important;
-    -webkit-overflow-scrolling: touch; /* Scroll fluido su iOS */
+    -webkit-overflow-scrolling: touch;
+    /* Scroll fluido su iOS */
 }
 
 /* 2. La tabella mantiene la struttura table e si estende oltre lo schermo */
-table, .table {
+table,
+.table {
     display: table !important;
     width: 100% !important;
-    min-width: 600px !important; /* FORZA la tabella ad essere più larga dello schermo smartphone */
+    min-width: 600px !important;
+    /* FORZA la tabella ad essere più larga dello schermo smartphone */
     border-collapse: collapse;
     margin: 20px 0;
 }
 
 /* 3. Regolazione celle: impedisce il collasso del testo */
-table th, table td, .table th, .table td {
+table th,
+table td,
+.table th,
+.table td {
     white-space: normal !important;
     word-break: break-word;
     padding: 8px 10px;
 }
 
 /* 4. Larghezze bilanciate per le colonne su mobile */
-table th:first-child, table td:first-child {
+table th:first-child,
+table td:first-child {
     min-width: 120px;
 }
 
 table td:last-child {
-    min-width: 280px; /* Garantisce ampio spazio leggibile alla colonna di destra */
+    min-width: 280px;
+    /* Garantisce ampio spazio leggibile alla colonna di destra */
 }
 
 /* -------------------- BOTTONE GOOGLE MAPS (PORTAMI QUI) -------------------- */
@@ -660,7 +723,7 @@ table td:last-child {
     font-weight: bold;
     padding: 6px 10px;
     border-radius: 20px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
     white-space: nowrap;
     transition: background-color 0.2s, transform 0.1s;
 }
@@ -676,10 +739,12 @@ table td:last-child {
         font-size: 11px;
         padding: 4px 8px;
     }
+
     .left-header-group {
         gap: 8px;
     }
 }
+
 /* -------------------- BOTTONE CRONOLOGIA ASCOLTI (DESKTOP ONLY) -------------------- */
 /* 1. NASCONDE IL BOTTONE DI DEFAULT (per smartphone e schermi piccoli) */
 .btn-cronologia-red {
@@ -702,6 +767,7 @@ table td:last-child {
 
 /* 2. MOSTRA IL BOTTONE SOLO SE LO SCHERMO È ALMENO 1024px (PC / Laptop) */
 @media screen and (min-width: 1024px) {
+
     header .btn-cronologia-red,
     .right-header-group .btn-cronologia-red {
         display: inline-block !important;
@@ -753,7 +819,8 @@ table td:last-child {
     background-color: #1a1a1a;
     cursor: pointer;
     user-select: none;
-    list-style: none; /* Rimuove la freccetta standard nei browser moderni */
+    list-style: none;
+    /* Rimuove la freccetta standard nei browser moderni */
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -784,7 +851,8 @@ table td:last-child {
 
 .category-accordion[open] .category-header {
     background-color: #222222;
-    color: #38ef7d; /* Colore d'evidenza quando la categoria è aperta */
+    color: #38ef7d;
+    /* Colore d'evidenza quando la categoria è aperta */
 }
 
 /* Lista dei POI all'interno del Sottomenu */
@@ -819,4 +887,4 @@ table td:last-child {
     font-size: 1.1rem;
     display: inline-block;
     min-width: 24px;
-}   
+}
